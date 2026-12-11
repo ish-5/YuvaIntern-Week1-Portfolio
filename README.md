@@ -25,7 +25,10 @@ This is a personal portfolio webpage developed as part of my
 - Applying basic CSS styling.
 
 ## Project Preview
-![Screenshots](screenshots/Portfolio screenshot 1.png , Portfolio Screenshot 2.png)
+## Project Preview
+
+- [Screenshots](screenshots/Portfolio%20screenshot%201.png)
+- [Screenshots](screenshots/Portfolio%20Screenshot%202.png)
 
 ## How to Run
 1. Download or clone this repository.
