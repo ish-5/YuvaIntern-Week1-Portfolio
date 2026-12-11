@@ -25,7 +25,7 @@ This is a personal portfolio webpage developed as part of my
 - Applying basic CSS styling.
 
 ## Project Preview
-## Project Preview
+
 
 - [Screenshots](screenshots/Portfolio%20screenshot%201.png)
 - [Screenshots](screenshots/Portfolio%20Screenshot%202.png)
